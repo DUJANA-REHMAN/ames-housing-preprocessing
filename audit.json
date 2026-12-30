@@ -1,0 +1,111 @@
+{
+  "dataset": "Ames Housing / labeled train.csv",
+  "target": "SalePrice",
+  "sales_per_year": {
+    "2006": 314,
+    "2007": 329,
+    "2008": 304,
+    "2009": 338,
+    "2010": 175
+  },
+  "splits": {
+    "train": {
+      "rows": 947,
+      "columns": 304,
+      "years": [
+        2006,
+        2007,
+        2008
+      ],
+      "missing": 0,
+      "infinite": 0,
+      "label_matches": 947,
+      "structural_flags": {
+        "NoGarage": 55,
+        "NoBasement": 19
+      },
+      "distinct_preserved": {
+        "LowQualFinSF": 17,
+        "3SsnPorch": 14,
+        "PoolArea": 8,
+        "MiscVal": 16,
+        "ScreenPorch": 52
+      }
+    },
+    "test": {
+      "rows": 513,
+      "columns": 304,
+      "years": [
+        2009,
+        2010
+      ],
+      "missing": 0,
+      "infinite": 0,
+      "label_matches": 513,
+      "structural_flags": {
+        "NoGarage": 26,
+        "NoBasement": 18
+      },
+      "distinct_preserved": {
+        "LowQualFinSF": 9,
+        "3SsnPorch": 9,
+        "PoolArea": 1,
+        "MiscVal": 14,
+        "ScreenPorch": 38
+      }
+    }
+  },
+  "feature_cells": 443840,
+  "unique_feature_rows": 1460,
+  "training_neighborhoods": 25,
+  "distinct_preserved": {
+    "LowQualFinSF": 24,
+    "3SsnPorch": 20,
+    "PoolArea": 8,
+    "MiscVal": 21,
+    "ScreenPorch": 76
+  },
+  "structural_flags": {
+    "NoGarage": 81,
+    "NoBasement": 37
+  },
+  "binary_matches_train": [
+    [
+      "MSSubClass_190",
+      "BldgType_2fmCon"
+    ],
+    [
+      "MSSubClass_90",
+      "BldgType_Duplex"
+    ],
+    [
+      "Condition2_RRAe",
+      "RoofStyle_Shed"
+    ],
+    [
+      "BsmtCond_Po",
+      "Electrical_Mix"
+    ]
+  ],
+  "binary_matches_all": [
+    [
+      "MSSubClass_90",
+      "BldgType_Duplex"
+    ]
+  ],
+  "unseen_test_entries_by_field": {
+    "Exterior1st": 4,
+    "Exterior2nd": 1,
+    "ExterCond": 1,
+    "MiscFeature": 2,
+    "BsmtFinType2": 1
+  },
+  "affected_test_rows": 8,
+  "sha256": {
+    "train.csv": "1e18addf81e5e4d347cc17ee6075bbe4a42b7fa26b9e5b063e8f692a5f929d41",
+    "X_train.csv": "d9d9e0ca54ec9f494d0c29053b651d0324287cb852f43bf35e6ba8a513b0a1cc",
+    "y_train.csv": "9c8e6b89e090492909d0c7edb5fa7800028ac250f61358a80d51d9a7c27c8b78",
+    "X_test.csv": "39077f2e3d0c1aa42763c4c145f356678d74d96d0c9ef0e55d37dfd891a0b290",
+    "y_test.csv": "3b22d39aa87acd401d55a853e719b8ebf103994fb0c15f32c2b2dc044b792266"
+  }
+}

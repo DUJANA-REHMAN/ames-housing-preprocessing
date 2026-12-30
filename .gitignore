@@ -1,0 +1,17 @@
+# Keep source files, derived records and local notebook state private.
+data/
+outputs/
+outputs_*/
+*.csv
+*.parquet
+*.pkl
+*.joblib
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db
+local-audit.json
